@@ -9,8 +9,9 @@
 - 🎓 B.Tech IT Student at Government College of Engineering, Amravati (2027).
 - 💻 Aspiring Software Developer interested in Java, DSA, and Full-Stack Development.
 - 🚀 Building projects using Spring Boot, React, and MySQL.
-- 🌐 Explore my [Portfolio Website](https://gunjan-portfolio-3bmde7r92-gunjan-s-projects6.vercel.app).
+- 🌐 Explore my [Portfolio Website](https://gunjan-portfolio-git-main-gunjan-s-projects6.vercel.app/)
 
+  
 ## 🧰 Tech Stack
 
 **Programming Languages**
@@ -75,8 +76,8 @@ A platform to organize DSA practice, track solved problems, and analyze coding p
 
 ## 🤝 Connect With Me
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gunjan-tehare-504821318/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gunjantehare7@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gunjan-tehare-504821318/)
 
-[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gunjan-portfolio-3bmde7r92-gunjan-s-projects6.vercel.app)
+[![Portfolio](https://gunjan-portfolio-git-main-gunjan-s-projects6.vercel.app/)
 
 ### ✨ Always Learning | Always Building | Always Improving 🚀
