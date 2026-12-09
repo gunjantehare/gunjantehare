@@ -6,13 +6,10 @@
 
 ## 🌱 About Me
 
-- 🎓 B.Tech Information Technology Student at Government College of Engineering, Amravati (2027).
-- 💻 Interested in Software Development and Full-Stack Engineering.
-- 🌱 Currently strengthening Java, Data Structures & Algorithms, and problem-solving.
-- 🔭 Building real-world projects using Spring Boot, React, and MySQL.
-- 🎯 Aspiring to become a Software Development Engineer.
-
----
+- 🎓 B.Tech IT Student at Government College of Engineering, Amravati (2027).
+- 💻 Aspiring Software Developer interested in Java, DSA, and Full-Stack Development.
+- 🚀 Building projects using Spring Boot, React, and MySQL.
+- 🌐 Explore my [Portfolio Website](https://gunjan-portfolio-3bmde7r92-gunjan-s-projects6.vercel.app).
 
 ## 🧰 Tech Stack
 
@@ -78,10 +75,8 @@ A platform to organize DSA practice, track solved problems, and analyze coding p
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gunjan-tehare-504821318/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/gunjantehare)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/gunjantehare07/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gunjan-tehare-504821318/)
 
----
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gunjan-portfolio-3bmde7r92-gunjan-s-projects6.vercel.app)
 
 ### ✨ Always Learning | Always Building | Always Improving 🚀
