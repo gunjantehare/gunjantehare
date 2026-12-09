@@ -16,77 +16,72 @@
 
 ## 🧰 Tech Stack
 
-**Languages**
+**Programming Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,cpp,js](https://skillicons.dev/icons?i=java,cpp,js)" /> \</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 **Backend & Database**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=spring,mysql,hibernate](https://skillicons.dev/icons?i=spring,mysql,hibernate)" /> \</p>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Tools**
+**Tools & Platforms**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea](https://skillicons.dev/icons?i=git,github,vscode,idea)" /> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🛒 NextCart — E-Commerce Application
+### 🛒 1. NextCart — E-Commerce Application
 
-Full-stack e-commerce application with authentication, product management, cart, and order functionality.
+A full-stack e-commerce application featuring authentication, product management, shopping cart, and order functionality.
 
-**Tech:** Java · Spring Boot · Hibernate · MySQL
+**Technologies:** Java · Spring Boot · Hibernate · MySQL
 
-[View Repository](https://github.com/gunjantehare/sb-ecom)
+🔗 [View Repository](https://github.com/gunjantehare/sb-ecom)
 
-### 💻 Code Pulse — DSA Tracker
+### 💻 2. Code Pulse — DSA Tracker
 
 A platform to organize DSA practice, track solved problems, and analyze coding progress.
 
-**Tech:** Java · Spring Boot · React · MySQL
+**Technologies:** Java · Spring Boot · React · MySQL
 
-*🚧 Currently in Development*
+🚧 Currently in Development
 
 ---
 
 ## 💻 LeetCode Stats
 
-\<p align="center">   \<img src="[https://leetcard.jacoblin.cool/gunjantehare07?theme=dark&font=Baloo&ext=heatmap](https://leetcard.jacoblin.cool/gunjantehare07?theme=dark\&font=Baloo\&ext=heatmap)" alt="LeetCode Statistics" /> \</p>
-
----
-
-## 📊 GitHub Stats
-
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=gunjantehare&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=gunjantehare\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gunjantehare&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gunjantehare\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![LeetCode Stats](https://leetcard.jacoblin.cool/gunjantehare07?theme=dark&font=Baloo&ext=heatmap)
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=gunjantehare&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=gunjantehare\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=gunjantehare&theme=tokyonight&hide_border=true)
 
 ---
 
-## 📈 Contribution Activity
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=gunjantehare&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=gunjantehare\&theme=tokyo-night\&hide_border=true)" /> \</p>
-
----
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/gunjan-tehare-504821318/](https://www.linkedin.com/in/gunjan-tehare-504821318/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/gunjantehare](https://github.com/gunjantehare)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://leetcode.com/u/gunjantehare07/](https://leetcode.com/u/gunjantehare07/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gunjan-tehare-504821318/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/gunjantehare)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/gunjantehare07/)
 
 ---
 
-\<p align="center">
-&#x20; \<b>✨ Always Learning | Always Building | Always Improving 🚀\</b>
-\</p>
-
+### ✨ Always Learning | Always Building | Always Improving 🚀
