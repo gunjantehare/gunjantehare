@@ -78,6 +78,6 @@ A platform to organize DSA practice, track solved problems, and analyze coding p
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gunjantehare7@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gunjan-tehare-504821318/)
 
-[![Portfolio](https://gunjan-portfolio-git-main-gunjan-s-projects6.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-8fe3c0?style=for-the-badge&logo=vercel&logoColor=black)](https://gunjan-portfolio-git-main-gunjan-s-projects6.vercel.app/)
 
-### ✨ Always Learning | Always Building | Always Improving 🚀
+### ✨ Always Learning | Always Building | Always Improving 
