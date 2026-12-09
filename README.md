@@ -1,85 +1,92 @@
-# 👋 Hi, I'm Gunjan Tehare
+# Hi 👋, I'm Gunjan Tehare
 
-### Aspiring Software Developer | B.Tech Information Technology Student
-
-I'm an Information Technology student at **Government College of Engineering, Amravati**, graduating in 2027. I enjoy solving problems, exploring new technologies, and building practical software applications.
-
-- 💻 Interested in Software Development and Full-Stack Engineering.
-- 🌱 Currently strengthening my Java, Data Structures & Algorithms, and problem-solving skills.
-- 🔭 Building projects using Spring Boot, React, and MySQL.
-- 🎯 Focused on writing clean code and developing real-world applications.
+### Final Year Information Technology Student | Aspiring Software Developer
 
 ---
 
-## 🛠️ Technical Skills
+## 🌱 About Me
 
-**Programming Languages**
+- 🎓 B.Tech Information Technology Student at Government College of Engineering, Amravati (2027).
+- 💻 Interested in Software Development and Full-Stack Engineering.
+- 🌱 Currently strengthening Java, Data Structures & Algorithms, and problem-solving.
+- 🔭 Building real-world projects using Spring Boot, React, and MySQL.
+- 🎯 Aspiring to become a Software Development Engineer.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,cpp,js](https://skillicons.dev/icons?i=java,cpp,js)" />
-\</p>
+---
+
+## 🧰 Tech Stack
+
+**Languages**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,cpp,js](https://skillicons.dev/icons?i=java,cpp,js)" /> \</p>
 
 **Frontend Development**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
+\</p>
 
 **Backend & Database**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,mysql,hibernate](https://skillicons.dev/icons?i=spring,mysql,hibernate)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=spring,mysql,hibernate](https://skillicons.dev/icons?i=spring,mysql,hibernate)" /> \</p>
 
-**Tools & Platforms**
+**Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea](https://skillicons.dev/icons?i=git,github,vscode,idea)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea](https://skillicons.dev/icons?i=git,github,vscode,idea)" /> \</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. NextCart — E-Commerce Application
+### 🛒 NextCart — E-Commerce Application
 
-A full-stack e-commerce application designed to provide essential online shopping functionality.
+Full-stack e-commerce application with authentication, product management, cart, and order functionality.
 
-- User authentication and authorization
-- Product management
-- Shopping cart functionality
-- Order management
+**Tech:** Java · Spring Boot · Hibernate · MySQL
 
-**Technologies:** Java · Spring Boot · Hibernate · MySQL
+[View Repository](https://github.com/gunjantehare/sb-ecom)
 
-🔗 [View Repository](https://github.com/gunjantehare/sb-ecom)
-### 2. Code Pulse — DSA Tracker
+### 💻 Code Pulse — DSA Tracker
 
-<sub>🚧 Currently in Development</sub>
+A platform to organize DSA practice, track solved problems, and analyze coding progress.
 
-A DSA tracking platform designed to help developers organize coding practice and monitor problem-solving progress.
+**Tech:** Java · Spring Boot · React · MySQL
 
-- Track solved coding problems
-- Organize problems by difficulty and topic
-- Search and filter problems
-- Monitor progress through analytics
-
-**Technologies:** Java · Spring Boot · React · MySQL
+*🚧 Currently in Development*
 
 ---
 
-## 💻 Coding Profiles
+## 💻 LeetCode Stats
 
-\<p>   \<a href="[https://leetcode.com/u/gunjantehare07/](https://leetcode.com/u/gunjantehare07/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a>   \<a href="[https://github.com/gunjantehare](https://github.com/gunjantehare)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<img src="[https://leetcard.jacoblin.cool/gunjantehare07?theme=dark&font=Baloo&ext=heatmap](https://leetcard.jacoblin.cool/gunjantehare07?theme=dark\&font=Baloo\&ext=heatmap)" alt="LeetCode Statistics" /> \</p>
+
+---
+
+## 📊 GitHub Stats
+
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=gunjantehare&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=gunjantehare\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gunjantehare&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gunjantehare\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🔥 Contribution Streak
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=gunjantehare&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=gunjantehare\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 📈 Contribution Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=gunjantehare&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=gunjantehare\&theme=tokyo-night\&hide_border=true)" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p>   \<a href="[https://www.linkedin.com/in/gunjan-tehare-504821318/](https://www.linkedin.com/in/gunjan-tehare-504821318/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/gunjantehare](https://github.com/gunjantehare)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/gunjan-tehare-504821318/](https://www.linkedin.com/in/gunjan-tehare-504821318/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/gunjantehare](https://github.com/gunjantehare)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://leetcode.com/u/gunjantehare07/](https://leetcode.com/u/gunjantehare07/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" />   \</a> \</p>
 
 ---
 
-### ✨ A Little About My Journey
+\<p align="center">
+&#x20; \<b>✨ Always Learning | Always Building | Always Improving 🚀\</b>
+\</p>
 
-I believe in continuous learning, consistent practice, and building things that solve real problems.
-
-**Always learning. Always building. Always improving.** 🚀
