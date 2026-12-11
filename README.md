@@ -80,4 +80,4 @@ A platform to organize DSA practice, track solved problems, and analyze coding p
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-8fe3c0?style=for-the-badge&logo=vercel&logoColor=black)](https://gunjan-portfolio-git-main-gunjan-s-projects6.vercel.app/)
 
-### ✨ Always Learning | Always Building | Always Improving 💫
+### ✨ Always Learning | Always Building | Always Improving
